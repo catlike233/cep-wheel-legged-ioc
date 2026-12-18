@@ -1,6 +1,6 @@
 # Variable-height wheel-legged robot | Data and simulation code
 
-**Che Zong, Wenfei Tang and Shuli Chen**  
+**Repository maintained by Che Zong**  
 [Input-Constrained Adaptive Inverse-Optimal Control of a Variable-Height Wheel-Legged Robot](https://doi.org/10.1016/j.conengprac.2026.107402)  
 *Control Engineering Practice*, article 107402
 
