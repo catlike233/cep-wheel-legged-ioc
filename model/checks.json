@@ -1,0 +1,84 @@
+{
+  "archived_controller_sha256": {
+    "base": "b33836fa32e5c3634d2d4443ab03bf4f6b1cf3447c76857d747c487a04b5dd37",
+    "derated": "6b593d53dc8dfd64be2c2d5591107016ad8fd4f097d829cded426fd7f0215083",
+    "sd_b75": "532dfb2b366f41d943e269d91004757df9b100c3e19cf4eaef706d2e54964cc0"
+  },
+  "verified_snapshot_counts": {
+    "base": 8,
+    "derated": 2,
+    "sd_b75": 1
+  },
+  "shared_core_exact_match": true,
+  "calibration_sample_counts_from_metadata": {
+    "training": 2920,
+    "validation": 416,
+    "test": 418,
+    "deployment_audit": 419
+  },
+  "height_nodes": 41,
+  "drift_columns": 12,
+  "mechanical_columns": 5,
+  "minimum_adjusted_input_gain": 0.8255065225704524,
+  "minimum_reference_P_eigenvalue": 0.5217182082250907,
+  "sd_b75_matrices": 861,
+  "minimum_sd_b75_P_eigenvalue": 0.01,
+  "return_P_exact_match": true,
+  "max_abs_velocity_fraction_error": 8.881784197001252e-16,
+  "diagnostic_spot_checks": {
+    "H-G3 on": {
+      "sample_count": 30,
+      "max_abs_lie_f": 2.220446049250313e-16,
+      "max_abs_lie_g": 1.7763568394002505e-15,
+      "max_abs_nominal_command": 1.1102230246251565e-16
+    },
+    "H-G3 off": {
+      "sample_count": 30,
+      "max_abs_lie_f": 8.881784197001252e-16,
+      "max_abs_lie_g": 7.105427357601002e-15,
+      "max_abs_nominal_command": 1.1102230246251565e-16
+    },
+    "H-G3 on with pulses": {
+      "sample_count": 30,
+      "max_abs_lie_f": 2.220446049250313e-16,
+      "max_abs_lie_g": 1.7763568394002505e-15,
+      "max_abs_nominal_command": 1.6653345369377348e-16
+    },
+    "H-G5 4 s": {
+      "sample_count": 29,
+      "max_abs_lie_f": 1.6653345369377348e-16,
+      "max_abs_lie_g": 3.552713678800501e-15,
+      "max_abs_nominal_command": 1.1102230246251565e-16
+    },
+    "H-G5 3 s": {
+      "sample_count": 30,
+      "max_abs_lie_f": 1.7763568394002505e-15,
+      "max_abs_lie_g": 7.105427357601002e-15,
+      "max_abs_nominal_command": 2.220446049250313e-16
+    },
+    "H-G6-03": {
+      "sample_count": 44,
+      "max_abs_lie_f": 8.881784197001252e-16,
+      "max_abs_lie_g": 4.440892098500626e-15,
+      "max_abs_nominal_command": 1.8735013540549517e-16
+    },
+    "H-G4 on": {
+      "sample_count": 58,
+      "max_abs_lie_f": 1.1102230246251565e-15,
+      "max_abs_lie_g": 7.105427357601002e-15,
+      "max_abs_nominal_command": 4.440892098500626e-16
+    },
+    "H-G4 off": {
+      "sample_count": 58,
+      "max_abs_lie_f": 1.7763568394002505e-15,
+      "max_abs_lie_g": 3.552713678800501e-15,
+      "max_abs_nominal_command": 2.220446049250313e-16
+    },
+    "SD-B75": {
+      "sample_count": 73,
+      "max_abs_lie_f": 3.9968028886505635e-15,
+      "max_abs_lie_g": 7.993605777301127e-15,
+      "max_abs_nominal_command": 3.0531133177191805e-16
+    }
+  }
+}

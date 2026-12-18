@@ -1,0 +1,12 @@
+setting,unit_or_scaling,simulation,hardware_base
+r,U/(T_tau^2 s),0.45,12
+b_s,U/(T_tau s),,1
+gamma,T_tau^2/U,2,0.4
+sigma,per_s,0.08,0.12
+initial_weight_norm,Nm,0,0
+pair_budget,Nm,30,6
+nominal_budget,Nm,25.5,5.1
+adaptive_budget,Nm,4.5,0.9
+barrier_weight,U,4,0.05
+rate_weight,s,0.10,0.03
+pitch_limit,deg,20,12

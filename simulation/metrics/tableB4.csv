@@ -1,0 +1,7 @@
+scenario,controller,completed,horizon_s,last_valid_s,failure_time_s,failure_pitch_deg,pitch_rms_deg,pitch_peak_deg,effort_Nm2s
+A1,proposed_adaptive,1,10.0,10.0,,,7.51758500881268,14.2077738325717,123.298947359559
+A1,proposed_no_adaptation,1,10.0,10.0,,,8.2433632175737,17.7062983353153,202.51360409557
+A2,proposed_adaptive,1,6.0,6.0,,,4.91727669352424,14.1206611674545,104.131042777164
+A2,quadratic_ioc_clipped,1,6.0,6.0,,,4.98630435068761,13.7754178416467,105.541144860408
+A3,proposed_adaptive,1,5.0,5.0,,,5.47940284354194,17.4316824083022,131.592159560041
+A3,proposed_no_barrier,0,5.0,0.63,0.64,-20.0232919513499,,,

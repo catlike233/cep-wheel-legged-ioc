@@ -1,0 +1,4 @@
+posture_command_mm,static_chassis_clearance_mm,reading_uncertainty_mm
+150,125,5
+165,135,5
+180,155,5

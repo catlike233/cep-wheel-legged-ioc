@@ -1,0 +1,96 @@
+{
+  "budgets": {
+    "base": {
+      "pair_limit": 6,
+      "nominal_limit": 5.1,
+      "adaptive_limit": 0.8999999999999999,
+      "projection_radius": 0.8999999999999999,
+      "separate_pulse_reserve": 0,
+      "per_wheel_limit": 3.0
+    },
+    "derated": {
+      "pair_limit": 3.0,
+      "nominal_limit": 2.38,
+      "adaptive_limit": 0.42,
+      "projection_radius": 0.42,
+      "separate_pulse_reserve": 0.2,
+      "per_wheel_limit": 1.5
+    },
+    "sd_b75": {
+      "pair_limit": 6.0,
+      "nominal_limit": 4.9,
+      "adaptive_limit": 0.9,
+      "projection_radius": 0.9,
+      "separate_pulse_reserve": 0.2,
+      "per_wheel_limit": 3.0
+    }
+  },
+  "records": {
+    "Q-H1": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.457
+    },
+    "Q-H2": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.457
+    },
+    "H-G3 on": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G3 off": {
+      "variant": "base",
+      "adaptation_enabled": false,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G3 on with pulses": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": true,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G5 4 s": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G5 3 s": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G6-03": {
+      "variant": "base",
+      "adaptation_enabled": true,
+      "pulses": false,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G4 on": {
+      "variant": "derated",
+      "adaptation_enabled": true,
+      "pulses": true,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "H-G4 off": {
+      "variant": "derated",
+      "adaptation_enabled": false,
+      "pulses": true,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    },
+    "SD-B75": {
+      "variant": "sd_b75",
+      "adaptation_enabled": true,
+      "pulses": true,
+      "recorded_gyro_bias_deg_s": -0.35851897741149646
+    }
+  }
+}
